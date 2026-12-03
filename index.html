@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Olee's Barber Shop | Channelview, Houston TX</title>
+<meta name="description" content="Olee's Barber Shop in Channelview, Houston. Look your best, feel your best, change the game. Clean cuts, beard work, wheelchair accessible. Book on Booksy.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#121212; --ink2:#1D1C1B; --paper:#F7F3EC; --paper2:#EDE6DA;
+  --red:#B83A2D; --red-hi:#D04A3C; --gold:#C89B54;
+  --dim-d:#B8B1A6; --dim-l:#585148; --line-d:#34312E; --line-l:#D8CFC0;
+  --f-display:"DM Serif Display","Georgia","Times New Roman",serif;
+  --f-body:"Manrope","Segoe UI",system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;min-height:100vh;height:auto;background:var(--ink);color:var(--paper);font-family:var(--f-body);font-size:17px;line-height:1.6;-webkit-text-size-adjust:100%}
+img{max-width:100%;height:auto}
+svg{display:block;width:100%;height:auto}
+a{color:inherit}
+.wrap{width:100%;max-width:1100px;margin:0 auto;padding-left:22px;padding-right:22px}
+h1,h2,h3{font-family:var(--f-display);font-weight:400;margin:0;line-height:.98;letter-spacing:-.005em}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.eyebrow{font-weight:800;font-size:.76rem;letter-spacing:.24em;text-transform:uppercase;color:var(--gold)}
+.light .eyebrow{color:var(--red)}
+
+.btn{display:inline-block;font-family:var(--f-body);font-weight:800;font-size:.86rem;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;text-align:center;padding:16px 28px;background:var(--red);color:#fff;border:2px solid var(--red);cursor:pointer;transition:background .15s,border-color .15s,color .15s}
+.btn:hover{background:var(--red-hi);border-color:var(--red-hi)}
+.btn.alt{background:transparent;color:var(--paper);border-color:var(--paper)}
+.btn.alt:hover{background:var(--paper);color:var(--ink)}
+.light .btn.alt{color:var(--ink);border-color:var(--ink)}
+.light .btn.alt:hover{background:var(--ink);color:var(--paper)}
+.btns .btn{margin:0 10px 12px 0}
+
+.concept{background:#000;color:var(--dim-d);font-size:.78rem;text-align:center;padding:8px 16px}
+.concept b{color:#fff;font-weight:700}
+
+/* header */
+header.top{background:var(--ink);border-bottom:1px solid var(--line-d)}
+header.top .wrap{padding-top:16px;padding-bottom:16px;overflow:hidden}
+.logo{float:left;font-family:var(--f-display);font-size:1.6rem;text-decoration:none;line-height:1}
+.logo small{display:block;font-family:var(--f-body);font-weight:700;font-size:.58rem;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);margin-top:6px}
+.hnav{float:right;padding-top:4px}
+.hnav a{display:inline-block;margin-left:26px;font-weight:600;font-size:.84rem;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;color:var(--dim-d)}
+.hnav a:hover{color:#fff}
+.hnav a.cta{color:#fff;background:var(--red);padding:10px 18px}
+.hnav a.cta:hover{background:var(--red-hi)}
+
+/* hero */
+.hero{position:relative;background:var(--ink);overflow:hidden}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.25fr .75fr;gap:30px;align-items:center;padding-top:70px;padding-bottom:78px}
+.hero .copy{min-width:0}
+.hero h1{font-size:clamp(3.2rem,11.5vw,8.2rem);margin:18px 0 0}
+.hero h1 span{display:block}
+.hero h1 span:nth-child(2){font-style:italic;color:var(--dim-d)}
+.hero h1 span:nth-child(3){color:var(--red-hi)}
+.hero p.lede{font-size:1.15rem;color:var(--dim-d);max-width:30em;margin:28px 0 30px}
+.hero p.lede b{color:var(--paper);font-weight:700}
+.art{max-width:330px;width:100%;margin:0 auto;color:var(--line-d)}
+.status{display:inline-block;margin:0 0 22px;padding:7px 14px;border:1px solid var(--line-d);font-size:.8rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--dim-d)}
+.status i{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--dim-d);margin-right:9px;vertical-align:middle}
+.status.open i{background:#4FBF7A}
+.status.open{color:var(--paper);border-color:#3A5D48}
+
+/* marks strip */
+.marks{background:var(--paper);color:var(--ink);border-top:6px solid var(--red)}
+.marks .wrap{display:grid;grid-template-columns:repeat(4,1fr);padding-top:0;padding-bottom:0}
+.marks div{padding:26px 18px 26px 0;border-left:1px solid var(--line-l);padding-left:20px;min-width:0}
+.marks div:first-child{border-left:0;padding-left:0}
+.marks b{display:block;font-family:var(--f-display);font-weight:400;font-size:1.55rem;line-height:1.05}
+.marks span{display:block;margin-top:4px;color:var(--dim-l);font-size:.9rem;line-height:1.4}
+
+section.block{padding-top:92px;padding-bottom:92px}
+.light{background:var(--paper);color:var(--ink)}
+.dark{background:var(--ink)}
+.sh{max-width:640px;margin-bottom:42px}
+.sh h2{font-size:clamp(2.6rem,7vw,4.6rem);margin-top:12px}
+.sh p{margin:16px 0 0;color:var(--dim-l);font-size:1.08rem}
+.dark .sh p{color:var(--dim-d)}
+
+/* services */
+.menu{border-top:2px solid var(--ink)}
+.item{display:grid;grid-template-columns:1fr auto auto;gap:6px 30px;align-items:center;padding:28px 0;border-bottom:1px solid var(--line-l)}
+.item>div:first-child{min-width:0}
+.item h3{font-size:clamp(1.8rem,4vw,2.5rem)}
+.item p{margin:8px 0 0;color:var(--dim-l);font-size:.98rem;max-width:44em}
+.item .t{font-weight:700;font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;color:var(--dim-l);white-space:nowrap;text-align:right}
+.item .p{font-family:var(--f-display);font-size:clamp(2.2rem,5vw,3.2rem);color:var(--red);line-height:1;text-align:right;font-variant-numeric:tabular-nums}
+.item .go{grid-column:auto}
+.item.feat{background:var(--ink);color:var(--paper);padding-left:24px;padding-right:24px;margin:0 -24px;border-bottom:0;position:relative}
+.item.feat p{color:var(--dim-d)}
+.item.feat .t{color:var(--dim-d)}
+.item.feat .p{color:var(--gold)}
+.badge{display:inline-block;font-family:var(--f-body);font-weight:800;font-size:.66rem;letter-spacing:.2em;text-transform:uppercase;background:var(--gold);color:var(--ink);padding:3px 9px;margin-bottom:10px}
+.note{margin:22px 0 0;color:var(--dim-l);font-size:.92rem}
+.menu .tail{margin-top:34px}
+
+/* olee */
+.olee{display:grid;grid-template-columns:.85fr 1.15fr;gap:60px;align-items:center}
+.card{position:relative;max-width:360px;width:100%;margin:0 auto;aspect-ratio:4/5;background:var(--ink2);border:1px solid var(--line-d);display:block;overflow:hidden}
+.card::before{content:"";position:absolute;left:14px;right:14px;top:14px;bottom:14px;border:1px solid var(--gold);opacity:.7}
+.card .mono{position:absolute;left:0;right:0;top:44%;transform:translateY(-50%);text-align:center;font-family:var(--f-display);font-size:clamp(5rem,18vw,8.5rem);color:var(--paper);line-height:1}
+.card .mono em{color:var(--red-hi)}
+.card small{position:absolute;left:0;right:0;bottom:30px;text-align:center;font-size:.7rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);font-weight:700}
+.olee h2{font-size:clamp(2.6rem,7vw,4.4rem);margin:12px 0 20px}
+.olee p{color:var(--dim-d);font-size:1.1rem;margin:0 0 16px;max-width:34em}
+.olee p b{color:var(--paper);font-weight:700}
+.olee blockquote{margin:26px 0 0;padding:4px 0 4px 20px;border-left:4px solid var(--red);font-family:var(--f-display);font-style:italic;font-size:clamp(1.5rem,3.6vw,2.1rem);line-height:1.15;color:var(--paper)}
+
+/* access */
+.vibes{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin:0;padding:0;list-style:none;border:1px solid var(--line-l);background:var(--paper)}
+.vibes li{padding:28px 22px;border-left:1px solid var(--line-l);min-width:0}
+.vibes li:first-child{border-left:0}
+.vibes .ic{display:block;width:36px;margin-bottom:16px;color:var(--red)}
+.vibes h3{font-size:1.6rem;line-height:1.05}
+.vibes p{margin:8px 0 0;color:var(--dim-l);font-size:.95rem;line-height:1.5}
+
+/* visit */
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:0;border:1px solid var(--line-d)}
+.visit>div{padding:clamp(28px,5vw,52px);min-width:0}
+.visit>div+div{background:var(--red);color:#fff}
+.visit h2{font-size:clamp(2.6rem,7vw,4.4rem);margin:12px 0 24px}
+.addr{font-family:var(--f-display);font-size:clamp(1.7rem,4.4vw,2.3rem);line-height:1.15}
+.addr span{display:block;color:var(--dim-d)}
+.visit .btns{margin-top:28px}
+.hours{width:100%;border-collapse:collapse;margin:0 0 6px}
+.hours th,.hours td{padding:13px 0;border-bottom:1px solid rgba(255,255,255,.35);text-align:left;font-weight:600}
+.hours td{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.hours th{padding-right:12px}
+@media (max-width:440px){.hours th,.hours td{font-size:.92rem}}
+.hours tr.today th,.hours tr.today td{font-weight:800}
+.hours tr.today th::after{content:" · Today";font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;opacity:.85}
+.visit .eyebrow.w{color:#fff;opacity:.85}
+.phone{display:inline-block;font-family:var(--f-display);font-size:clamp(2rem,6vw,2.8rem);text-decoration:none;line-height:1;margin:22px 0 18px;border-bottom:3px solid #fff}
+.visit .btn.w{background:#fff;color:var(--ink);border-color:#fff}
+.visit .btn.w:hover{background:var(--paper)}
+
+/* closer */
+.closer{background:var(--paper);color:var(--ink);text-align:center;padding:96px 0;border-top:6px solid var(--red)}
+.closer h2{font-size:clamp(2.8rem,9vw,6rem)}
+.closer h2 em{color:var(--red)}
+.closer p{color:var(--dim-l);margin:16px auto 30px;max-width:28em}
+footer{background:#000;color:var(--dim-d);padding:34px 0 40px;font-size:.88rem;text-align:center}
+footer b{color:#fff;font-weight:700}
+footer p{margin:6px 0}
+
+.mbar{display:none}
+
+@media (max-width:900px){
+  .hero .wrap{grid-template-columns:1fr}
+  .art{display:none}
+  .marks .wrap{grid-template-columns:1fr 1fr}
+  .marks div:nth-child(3){border-left:0;padding-left:0}
+  .marks div:nth-child(n+3){border-top:1px solid var(--line-l)}
+  .olee,.visit{grid-template-columns:1fr}
+  .olee{gap:40px}
+  .vibes{grid-template-columns:1fr 1fr}
+  .vibes li:nth-child(3){border-left:0}
+  .vibes li:nth-child(n+3){border-top:1px solid var(--line-l)}
+  .hnav a:not(.cta){display:none}
+}
+@media (max-width:720px){
+  body{padding-bottom:82px}
+  .hnav{display:none}
+  .logo{float:none;display:block;text-align:center}
+  .hero .wrap{padding-top:48px;padding-bottom:56px}
+  section.block{padding-top:64px;padding-bottom:64px}
+  .closer{padding:64px 0}
+  .item{grid-template-columns:1fr auto;grid-template-areas:"info price" "time go";gap:12px 18px}
+  .item>div:first-child{grid-area:info}
+  .item .p{grid-area:price}
+  .item .t{grid-area:time;text-align:left}
+  .item .go{grid-area:go;justify-self:end}
+  .item.feat{margin:0 -22px;padding-left:22px;padding-right:22px}
+  .mbar{display:block;position:fixed;left:0;right:0;bottom:0;z-index:50;background:var(--ink);border-top:3px solid var(--red);padding:10px 14px calc(10px + env(safe-area-inset-bottom,0px));font-size:0;white-space:nowrap}
+  .mbar a{display:inline-block;width:calc(50% - 5px);margin:0 5px 0 0;font-size:.82rem;padding:14px 6px}
+  .mbar a+a{margin:0 0 0 5px}
+}
+@media (max-width:440px){
+  .marks .wrap{grid-template-columns:1fr}
+  .marks div{border-left:0!important;padding-left:0!important;border-top:1px solid var(--line-l)}
+  .marks div:first-child{border-top:0}
+  .vibes{grid-template-columns:1fr}
+  .vibes li{border-left:0!important;border-top:1px solid var(--line-l)}
+  .vibes li:first-child{border-top:0}
+  .btns .btn{display:block;margin-right:0}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto} .btn{transition:none}}
+</style>
+</head>
+<body>
+
+<div class="concept">Concept preview by <b>Senzo Phahlane</b> for Olee's Barber Shop. Not the shop's official website.</div>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#top">Olee's<small>Barber Shop · Channelview</small></a>
+    <nav class="hnav" aria-label="Main">
+      <a href="#services">Services</a>
+      <a href="#olee">Meet Olee</a>
+      <a href="#visit">Hours</a>
+      <a class="cta" href="https://booksy.com/en-us/538995_olees-barber-shop-channelview_barber-shop_36800_houston" target="_blank" rel="noopener noreferrer">Book now</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap">
+      <div class="copy">
+        <div class="eyebrow">Channelview · Houston, TX</div>
+        <h1><span>Look your best.</span><span>Feel your best.</span><span>Change the game.</span></h1>
+        <p class="lede">Welcome to Olee's Barber Shop. <b>Clean cuts, sharp beard work</b> and a patient, welcoming chair, with a barber and beauty lounge feel.</p>
+        <div class="status" id="status" role="status"><i></i><span id="statusText">Hours below</span></div>
+        <div class="btns">
+          <a class="btn" href="https://booksy.com/en-us/538995_olees-barber-shop-channelview_barber-shop_36800_houston" target="_blank" rel="noopener noreferrer">Book on Booksy</a>
+          <a class="btn alt" href="tel:+18323764030">Call (832) 376-4030</a>
+        </div>
+      </div>
+      <div class="art" aria-hidden="true">
+        <svg viewBox="0 0 300 420" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+          <circle cx="86" cy="330" r="46"/>
+          <circle cx="86" cy="330" r="22"/>
+          <circle cx="214" cy="330" r="46"/>
+          <circle cx="214" cy="330" r="22"/>
+          <path d="M112 292 L196 40 L214 36 L150 300"/>
+          <path d="M188 292 L104 40 L86 36 L150 300"/>
+          <circle cx="150" cy="300" r="7" fill="currentColor"/>
+          <path d="M30 60 H70 M20 90 H60 M240 100 H280 M250 130 H290" stroke="#B83A2D" stroke-width="4"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <div class="marks">
+    <div class="wrap">
+      <div><b>Clean cuts</b><span>Sharp lines, every time</span></div>
+      <div><b>Beard work</b><span>Shaped and finished right</span></div>
+      <div><b>Patient &amp; welcoming</b><span>Everyone gets a good chair</span></div>
+      <div><b>Wheelchair accessible</b><span>Easy for every client</span></div>
+    </div>
+  </div>
+
+  <section class="block light" id="services">
+    <div class="wrap">
+      <div class="sh">
+        <div class="eyebrow">Services &amp; Pricing</div>
+        <h2>Straight prices. Sharp results.</h2>
+        <p>Pick your service, then book your time on Booksy.</p>
+      </div>
+      <div class="menu">
+        <article class="item">
+          <div><h3>Adult Haircut</h3></div>
+          <div class="t">45 min</div><div class="p">$45</div>
+          <a class="btn go" href="https://booksy.com/en-us/538995_olees-barber-shop-channelview_barber-shop_36800_houston" target="_blank" rel="noopener noreferrer">Book</a>
+        </article>
+        <article class="item">
+          <div><h3>Haircut &amp; Beard</h3></div>
+          <div class="t">45 min</div><div class="p">$55</div>
+          <a class="btn go" href="https://booksy.com/en-us/538995_olees-barber-shop-channelview_barber-shop_36800_houston" target="_blank" rel="noopener noreferrer">Book</a>
+        </article>
+        <article class="item">
+          <div><h3>Kid Cut</h3><p>For ages 14 and under.</p></div>
+          <div class="t">45 min</div><div class="p">$35</div>
+          <a class="btn go" href="https://booksy.com/en-us/538995_olees-barber-shop-channelview_barber-shop_36800_houston" target="_blank" rel="noopener noreferrer">Book</a>
+        </article>
+        <article class="item feat">
+          <div><span class="badge">The full treatment</span><h3>The Bossman</h3><p>Cut, beard, brows, enhancements and a mask.</p></div>
+          <div class="t">1 hr</div><div class="p">$65</div>
+          <a class="btn go" href="https://booksy.com/en-us/538995_olees-barber-shop-channelview_barber-shop_36800_houston" target="_blank" rel="noopener noreferrer">Book</a>
+        </article>
+      </div>
+      <p class="note">Prices and times as listed on Booksy.</p>
+    </div>
+  </section>
+
+  <section class="block dark" id="olee">
+    <div class="wrap">
+      <div class="olee">
+        <div class="card" role="img" aria-label="Placeholder for a portrait of Olee the Barber">
+          <div class="mono">O<em>.</em></div>
+          <small>Photo of Olee coming soon</small>
+        </div>
+        <div>
+          <div class="eyebrow">Meet your barber</div>
+          <h2>Olee the Barber.</h2>
+          <p>Octavio <b>"Olee" Arredondo</b> runs the chair at Olee's Barber Shop in Channelview. Expect a clean cut, careful beard work and a barber who takes his time with you.</p>
+          <p>It's a barber shop with a beauty lounge feel: confident, welcoming and easy to settle into, whether it's your first visit or your fiftieth.</p>
+          <blockquote>Look your best, feel your best, change the game.</blockquote>
+          <div class="btns" style="margin-top:28px">
+            <a class="btn" href="https://booksy.com/en-us/538995_olees-barber-shop-channelview_barber-shop_36800_houston" target="_blank" rel="noopener noreferrer">Book with Olee</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block light" id="vibe">
+    <div class="wrap">
+      <div class="sh">
+        <div class="eyebrow">The shop</div>
+        <h2>Made for everybody.</h2>
+        <p>A shop that welcomes you the second you walk in.</p>
+      </div>
+      <ul class="vibes">
+        <li>
+          <span class="ic"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8 40 L30 18"/><path d="M30 18 L36 12 L42 18 L36 24 Z"/><path d="M6 44 H16"/></svg></span>
+          <h3>Clean cuts</h3><p>Crisp fades and lines that hold up all week.</p>
+        </li>
+        <li>
+          <span class="ic"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M10 18 C10 10 16 6 24 6 S38 10 38 18 V24 C38 34 32 42 24 42 S10 34 10 24 Z"/><path d="M16 26 C20 30 28 30 32 26"/></svg></span>
+          <h3>Beard work</h3><p>Shaped, lined up and finished with care.</p>
+        </li>
+        <li>
+          <span class="ic"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M24 41 C8 30 6 20 12 14 C17 9 22 12 24 17 C26 12 31 9 36 14 C42 20 40 30 24 41 Z"/></svg></span>
+          <h3>Patient &amp; welcoming</h3><p>No rush, no judgement. Kids and adults both welcome.</p>
+        </li>
+        <li>
+          <span class="ic"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="22" cy="8" r="3.4"/><path d="M22 14 V26 H32 L36 38"/><path d="M22 20 H31"/><path d="M16 26 A10 10 0 1 0 30 38"/></svg></span>
+          <h3>Wheelchair accessible</h3><p>Accessible, so every client can get in and get a great cut.</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="block dark" id="visit">
+    <div class="wrap">
+      <div class="visit">
+        <div>
+          <div class="eyebrow">Visit the shop</div>
+          <h2>Find us in Channelview.</h2>
+          <div class="addr">5310 East Sam Houston Pkwy N, Ste N<span>Houston, TX 77015</span></div>
+          <div class="btns">
+            <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=5310+E+Sam+Houston+Pkwy+N+Ste+N+Houston+TX+77015" target="_blank" rel="noopener noreferrer">Open in Google Maps</a>
+          </div>
+        </div>
+        <div>
+          <div class="eyebrow w">Hours</div>
+          <table class="hours" id="hours">
+            <tr data-d="1,2,3,4,5"><th scope="row">Monday to Friday</th><td>10:00 AM – 7:00 PM</td></tr>
+            <tr data-d="6"><th scope="row">Saturday</th><td>10:00 AM – 6:00 PM</td></tr>
+            <tr data-d="0"><th scope="row">Sunday</th><td>Closed</td></tr>
+          </table>
+          <a class="phone" href="tel:+18323764030">(832) 376-4030</a>
+          <p style="margin:0 0 20px">
+            <a class="btn w" href="https://booksy.com/en-us/538995_olees-barber-shop-channelview_barber-shop_36800_houston" target="_blank" rel="noopener noreferrer">Book on Booksy</a>
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="closer">
+    <div class="wrap">
+      <h2>Ready to <em>change the game?</em></h2>
+      <p>Book your chair, give the shop a call, or stop by.</p>
+      <div class="btns">
+        <a class="btn" href="https://booksy.com/en-us/538995_olees-barber-shop-channelview_barber-shop_36800_houston" target="_blank" rel="noopener noreferrer">Book on Booksy</a>
+        <a class="btn alt" href="tel:+18323764030">Call now</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><b>Olee's Barber Shop – Channelview</b> · 5310 East Sam Houston Pkwy N, Ste N, Houston, TX 77015 · (832) 376-4030</p>
+    <p>Concept preview by Senzo Phahlane. Details will be confirmed with the shop.</p>
+  </div>
+</footer>
+
+<div class="mbar">
+  <a class="btn alt" href="tel:+18323764030">Call</a>
+  <a class="btn" href="https://booksy.com/en-us/538995_olees-barber-shop-channelview_barber-shop_36800_houston" target="_blank" rel="noopener noreferrer">Book now</a>
+</div>
+
+<script>
+/* Shows "Open now / Closed" using Houston time (America/Chicago) and the hours listed above. */
+(function(){
+  try{
+    var parts=new Intl.DateTimeFormat('en-US',{timeZone:'America/Chicago',weekday:'short',hour:'numeric',minute:'numeric',hour12:false}).formatToParts(new Date());
+    var get=function(t){for(var i=0;i<parts.length;i++){if(parts[i].type===t)return parts[i].value}return ''};
+    var map={Sun:0,Mon:1,Tue:2,Wed:3,Thu:4,Fri:5,Sat:6};
+    var day=map[get('weekday')];
+    var mins=(parseInt(get('hour'),10)%24)*60+parseInt(get('minute'),10);
+    var open=null,close=null,label='';
+    if(day>=1&&day<=5){open=600;close=1140;label='7:00 PM'}
+    else if(day===6){open=600;close=1080;label='6:00 PM'}
+    var el=document.getElementById('status'),tx=document.getElementById('statusText');
+    if(open!==null&&mins>=open&&mins<close){el.className='status open';tx.textContent='Open now · closes '+label}
+    else if(day===0){tx.textContent='Closed today · opens Monday 10:00 AM'}
+    else{tx.textContent='Closed now · see hours below'}
+    document.querySelectorAll('#hours tr').forEach(function(r){
+      if(r.getAttribute('data-d').split(',').indexOf(String(day))>-1)r.className='today';
+    });
+  }catch(e){}
+})();
+</script>
+</body>
+</html>
